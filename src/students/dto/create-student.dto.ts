@@ -4,14 +4,14 @@ export class CreateStudentDto {
   /** Full name of the student */
   @IsString()
   @MaxLength(255)
-  name: string;
+  name!: string;
 
   /** Unique email address */
   @IsEmail()
-  email: string;
+  email!: string;
 
   /** Unique student/matric number */
   @IsString()
   @MaxLength(50)
-  studentNumber: string;
+  studentNumber!: string;
 }

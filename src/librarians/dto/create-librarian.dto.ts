@@ -4,14 +4,14 @@ export class CreateLibrarianDto {
   /** Full name of the librarian */
   @IsString()
   @MaxLength(255)
-  name: string;
+  name!: string;
 
   /** Unique email address */
   @IsEmail()
-  email: string;
+  email!: string;
 
   /** Unique employee number */
   @IsString()
   @MaxLength(50)
-  employeeNumber: string;
+  employeeNumber!: string;
 }

@@ -4,12 +4,12 @@ export class CreateBookDto {
   /** Title of the book */
   @IsString()
   @MaxLength(255)
-  title: string;
+  title!: string;
 
   /** Name of the author */
   @IsString()
   @MaxLength(255)
-  author: string;
+  author!: string;
 
   /** ISBN — unique if provided */
   @IsOptional()
@@ -25,5 +25,5 @@ export class CreateBookDto {
 
   /** ID of the category this book belongs to */
   @IsInt()
-  categoryId: number;
+  categoryId!: number;
 }
