@@ -1,0 +1,14 @@
+// Base Prisma schema: generator + datasource only.
+// Models live next to their feature modules (src/<module>/<module>.prisma)
+// and are merged automatically (multi-file schema).
+// Docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider     = "prisma-client"
+  output       = "../../generated/prisma"
+  moduleFormat = "cjs"
+}
+
+datasource db {
+  provider = "mysql"
+}

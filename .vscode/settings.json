@@ -1,0 +1,25 @@
+{
+  // Use the workspace TypeScript so version matches the project
+  "typescript.tsdk": "node_modules/typescript/lib",
+
+  // Prettier formats on save; ESLint surfaces lint + type-aware errors inline
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+
+  // Show ESLint problems inline in the editor (flat config)
+  "eslint.useFlatConfig": true,
+  "eslint.validate": ["javascript", "typescript"],
+  "eslint.run": "onType",
+
+  // Keep the generated Prisma client out of search/watch noise
+  "files.exclude": {
+    "generated": true
+  },
+  "search.exclude": {
+    "generated": true,
+    "dist": true
+  }
+}

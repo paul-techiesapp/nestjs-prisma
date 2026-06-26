@@ -1,0 +1,10 @@
+/// A category that books belong to (e.g. Fiction, Science).
+model BookCategory {
+  id        Int      @id @default(autoincrement())
+  name      String   @unique
+  books     Book[]
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("book_category")
+}

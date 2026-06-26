@@ -1,0 +1,15 @@
+/// A book in the library catalogue.
+model Book {
+  id          Int          @id @default(autoincrement())
+  title       String
+  author      String
+  isbn        String?      @unique
+  totalCopies Int          @default(1) @map("total_copies")
+  categoryId  Int          @map("category_id")
+  category    BookCategory @relation(fields: [categoryId], references: [id])
+  createdAt   DateTime     @default(now()) @map("created_at")
+  updatedAt   DateTime     @updatedAt @map("updated_at")
+
+  @@index([categoryId])
+  @@map("books")
+}
